@@ -1,0 +1,31 @@
+{
+  "name": "fiori-inline-edit",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.1",
+    "@cap-js/sqlite": "^2",
+    "cds-plugin-ui5": "^0.13.6"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-users": "cds watch --open users/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "cds": {
+    "fiori": {
+      "direct_crud": true
+    },
+    "requires": {
+      "auth": "mocked"
+    }
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "sapux": [
+    "app/users"
+  ]
+}

@@ -1,0 +1,19 @@
+
+# Claude Code
+.claude/
+.mcp.json
+tmp/
+
+# Dependencies
+node_modules/
+
+# CAP build / runtime artifacts
+gen/
+*.db
+*.sqlite
+.cds-services.json
+
+# Misc
+dist/
+.DS_Store
+*.log
