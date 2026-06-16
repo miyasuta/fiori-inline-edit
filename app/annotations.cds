@@ -23,7 +23,7 @@ annotate AdminService.Users with {
   division @Common: {
     Text                     : division.name,
     TextArrangement          : #TextOnly,
-    ValueListWithFixedValues : true
+    ValueListWithFixedValues : false
   };
 }
 

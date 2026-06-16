@@ -99,12 +99,17 @@
               "contextPath": "/Users",
               "variantManagement": "Page",
               "inlineEdit": {
-                "enabledFields": ["adminFlag", "division_ID"]
+                "enabledFields": [
+                  "adminFlag",
+                  "division_ID"
+                ]
               },
               "controlConfiguration": {
                 "@com.sap.vocabularies.UI.v1.LineItem": {
                   "tableSettings": {
-                    "type": "ResponsiveTable"
+                    "enableMassEdit": {
+                      "visibleFields": "adminFlag,division_ID"
+                    }
                   }
                 }
               }
